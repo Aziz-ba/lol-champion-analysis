@@ -14,7 +14,7 @@ Built from a Kaggle Solo/Duo-Queue dataset, with heavy use of **pandas** and int
 
 ## 🧭 What the analysis does
 
-- **Classifies every champion** by its 6 archetypes - *Assassin, Fighter (Combattant), Mage, Marksman (Distance), Support, Tank*.
+- **Classifies every champion** by its 6 archetypes - *Assassin, Fighter, Mage, Marksman, Support, Tank*.
 - Breaks champions down by their 5 **roles / lanes** - Top, Mid, ADC, Support, Jungle - using **role-rate %** (how often a champion is played in each lane).
 - Computes a **tier score** = relationship between **pick rate** and **win rate**, to rank champion strength in the current meta.
 - Visualizes distributions and win/pick relationships to reason about **composition balance**.
