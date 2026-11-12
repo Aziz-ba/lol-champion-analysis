@@ -21,6 +21,10 @@ Built from a Kaggle Solo/Duo-Queue dataset, with heavy use of **pandas** and int
 
 ---
 
+## 📅 Data Freshness
+**Patch Version:** Reflected by the Kaggle Solo/Duo Queue dataset.
+**Update Process:** Update the source data and rerun the cells in `notebooks/lol_champion_analysis.ipynb` to regenerate the analysis.
+
 ## 📊 Data
 
 - **Source:** Kaggle - League of Legends Solo/Duo Queue statistics (champion pick rate, win rate, role rate, etc.).
