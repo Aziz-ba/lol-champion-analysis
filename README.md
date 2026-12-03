@@ -32,6 +32,17 @@ Built from a Kaggle Solo/Duo-Queue dataset, with heavy use of **pandas** and int
 
 ---
 
+## 📥 Get the data
+
+The dataset is **not included** in this repo (too large for Git).
+
+1. Download **"League of Legends Champion Stats 12.21"** from Kaggle:  
+   https://www.kaggle.com/datasets/vivovinco/league-of-legends-champion-stats
+2. Place the CSV file in the `data/` folder with a `;` separator, so the path is:  
+   `data/League of Legends Champion Stats 12.21.csv`
+
+---
+
 ## 🚀 Run it
 
 ```bash
