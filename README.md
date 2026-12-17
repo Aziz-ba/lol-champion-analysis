@@ -21,6 +21,38 @@ Built from a Kaggle Solo/Duo-Queue dataset, with heavy use of **pandas** and int
 
 ---
 
+## 🏆 Key Findings
+
+Per-lane conclusions drawn from the pick-rate / win-rate / ban-rate analysis (notebook cells under *"Conclusion d'analyse"*):
+
+| Lane | Dominant archetype | Why |
+|---|---|---|
+| **Top** | Fighters / bruisers | Best pick-rate-to-win-rate ratio in the current patch (e.g. Aatrox: heavily played *and* winning, hence a "God" tier score). |
+| **Mid** | Mages | Consistently ahead on the win-rate curve across the most-played champions. |
+| **ADC** | Marksmen only | The role has a single archetype, so the "best" pick is purely patch/item dependent rather than archetype dependent. |
+| **Support** | Enchanters | Outperform damage-support mages (Brand, Vel'Koz, Heimerdinger) - enchanters are picked and win more. |
+| **Jungle** | Mixed, patch-dependent | Top 5 junglers split 3 Fighters / 1 Marksman / 1 Assassin; standout picks: **Graves** (Marksman), **Viego** (Assassin), **Lee Sin** (Fighter). |
+
+**Ban-rate signal (what the enemy team fears most):**
+- **Top:** bruisers are banned most - the same archetype that dominates the lane.
+- **Mid:** assassins are banned more than mages, despite mages winning more - a strong early-game assassin can end the lane before the mage scales.
+- **Support:** enchanters are banned most - champions like Lulu, Renata or Yuumi can make an ADC "broken" and swing a game by themselves.
+- **Jungle:** fighters are the most feared - enough damage *and* tankiness to take over the late game (e.g. Lee Sin, Hecarim).
+
+**Resulting composition** (archetype-driven, no champion-synergy modeling):
+
+| Role | Champion(s) | Archetype |
+|---|---|---|
+| Top | Aatrox | Fighter |
+| Mid | Sylas / Akali / Syndra | Mage |
+| ADC | Kai'Sa / Caitlyn / Ezreal | Marksman |
+| Support | Nami / Yuumi / Lux | Enchanter |
+| Jungle | Viego / Graves / Lee Sin | Assassin / Fighter / Marksman |
+
+> The analysis flags that assassin supports actually test with better stats than enchanters, but the recommended comp sticks with enchanters since that is what the archetype-level data in the *Support* lane consistently favors.
+
+---
+
 ## 📅 Data Freshness
 **Patch Version:** Reflected by the Kaggle Solo/Duo Queue dataset.
 **Update Process:** Update the source data and rerun the cells in `notebooks/lol_champion_analysis.ipynb` to regenerate the analysis.
